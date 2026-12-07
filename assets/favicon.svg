@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 108 108" role="img" aria-labelledby="title">
+      <title id="title">方圆：左侧菱形与右侧粉圆，交集留白</title><style>svg{color:#1c1c20}@media(prefers-color-scheme:dark){svg{color:#fff}}</style><defs>
+        <mask id="fy-square-only" maskUnits="userSpaceOnUse" x="0" y="0" width="108" height="80.000">
+          <g fill="white"><polygon points="3,40 38,5 73,40 38,75"/></g><g fill="black"><circle cx="68" cy="40" r="34"/></g>
+        </mask>
+        <mask id="fy-circle-only" maskUnits="userSpaceOnUse" x="0" y="0" width="108" height="80.000">
+          <g fill="white"><circle cx="68" cy="40" r="34"/></g><g fill="black"><polygon points="3,40 38,5 73,40 38,75"/></g>
+        </mask>
+      </defs>
+      <g fill="currentColor" mask="url(#fy-square-only)"><polygon points="3,40 38,5 73,40 38,75"/></g>
+      <g fill="#dc1578" mask="url(#fy-circle-only)"><circle cx="68" cy="40" r="34"/></g>
+    </svg>

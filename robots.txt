@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zheng-fangyuan.github.io/sitemap.xml
