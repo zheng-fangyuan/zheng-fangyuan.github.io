@@ -926,7 +926,7 @@ html,body{margin:0;background:#fff}
 #fz-site .fz-teaching-layout{grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);gap:24px;align-items:stretch}
 #fz-site .fz-teaching-layout .fz-rows{min-width:0}
 #fz-site .fz-teaching-feature{width:100%;min-height:230px;aspect-ratio:1.9}
-#fz-site .fz-teaching-feature img{object-position:43% 54%}
+#fz-site .fz-teaching-feature img{object-position:51% 58%}
 @media(max-width:700px){
  #fz-site .fz-teaching-layout{grid-template-columns:minmax(0,1fr);gap:18px}
  #fz-site .fz-teaching-feature{min-height:190px;aspect-ratio:1.8}
